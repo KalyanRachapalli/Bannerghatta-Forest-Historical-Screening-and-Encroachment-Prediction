@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e3a2b">
+  <title>Bannerghatta Forest Monitor</title>
+  <link rel="icon" href="/assets/forest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/assets/map-theme.css">
+  <script defer src="/assets/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <button class="mobile-toggle" id="mobile-toggle" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <aside id="sidebar" class="sidebar">
+    <a class="brand" href="#overview">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 32c9-2 19-12 26-25M14 27C7 20 9 11 15 9c2 5 4 11 2 15M22 19c0-10 7-14 12-12-1 7-4 12-12 12M18 24c7 0 12 0 15-5 1 8-8 12-17 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>Bannerghatta<small>Forest Monitor</small></span>
+    </a>
+    <nav aria-label="Forest Monitor">
+      <a href="#overview">Overview</a>
+      <p>Historical analysis</p>
+      <a href="#historical">Change screening</a>
+      <a href="#spectral">Satellite explorer</a>
+      <p>Predictive analysis</p>
+      <a href="#forecast">Forecast risk map</a>
+      <a href="#patrol">Patrol priorities</a>
+      <a href="#insights">Model insights</a>
+      <p>Research</p>
+      <a href="#validation">Model validation</a>
+      <a href="#method">Data & methodology</a>
+      <a href="#runs">Pipeline & runs</a>
+      <a href="#downloads">Downloads</a>
+    </nav>
+    <div class="sidebar-footer"><span class="online-dot"></span> Local research workspace</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span>Bannerghatta National Park <span aria-hidden="true">/</span> Karnataka</span>
+      <button id="presentation" aria-pressed="false">Presentation view</button>
+    </header>
+    <main id="content" tabindex="-1">
+      <header id="heading"></header>
+      <section class="source-panel" aria-label="Analysis years">
+        <div class="year-fields">
+          <div>
+            <label for="start-year">Start year</label>
+            <select id="start-year" aria-describedby="source-status" disabled><option>Loading…</option></select>
+          </div>
+          <div>
+            <label id="end-year-label" for="end-year">End year</label>
+            <select id="end-year" aria-describedby="source-status" disabled><option>Loading…</option></select>
+          </div>
+        </div>
+        <p id="source-status" aria-live="polite"></p>
+      </section>
+      <div id="view" aria-live="polite"><p class="empty">Opening local results…</p></div>
+    </main>
+    <footer>Bannerghatta Forest Monitor · Satellite screening and field review support</footer>
+  </div>
+</body>
+</html>
