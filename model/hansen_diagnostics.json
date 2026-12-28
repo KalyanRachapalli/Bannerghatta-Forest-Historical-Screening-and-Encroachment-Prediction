@@ -1,0 +1,82 @@
+{
+  "status": "available",
+  "provenance": "real saved live raster/vector bundle",
+  "reference": "Hansen 2023\u20132024 loss-year codes compared with screening vegetation-loss candidates",
+  "source_directory": "C:\\Users\\kalya\\Documents\\Codex\\2026-11-23\\files-pasted-by-the-user-build\\.cache\\live-final-20m",
+  "reference_positive_pixels": 1091,
+  "valid_comparison_pixels": 369147,
+  "baseline_reproduction": {
+    "precision": 0.01774695726011888,
+    "recall": 0.5747021081576535,
+    "expected_precision": 0.01774695726011888,
+    "expected_recall": 0.5747021081576535,
+    "matches_saved_summary": true
+  },
+  "scenarios": [
+    {
+      "scenario": "baseline_all_valid_exact",
+      "domain": "all valid optical pixels",
+      "screening_filter": "raw screening candidates",
+      "precision": 0.01774695726011888,
+      "recall": 0.5747021081576535,
+      "predicted_pixels": 35330,
+      "hansen_loss_pixels": 1091,
+      "matched_prediction_pixels": 627,
+      "matched_hansen_pixels": 627,
+      "tolerance_pixels": 0
+    },
+    {
+      "scenario": "baseline_forest_domain_exact",
+      "domain": "baseline NDVI >= 0.4",
+      "screening_filter": "raw screening candidates",
+      "precision": 0.01774695726011888,
+      "recall": 0.7411347517730497,
+      "predicted_pixels": 35330,
+      "hansen_loss_pixels": 846,
+      "matched_prediction_pixels": 627,
+      "matched_hansen_pixels": 627,
+      "tolerance_pixels": 0,
+      "precision_change_vs_baseline": 0.0,
+      "recall_change_vs_baseline": 0.16643264361539611
+    },
+    {
+      "scenario": "persistence_filter_exact",
+      "domain": "all valid optical pixels",
+      "screening_filter": "retrospective annual persistence subset",
+      "precision": 0.0385236199289788,
+      "recall": 0.3281393217231897,
+      "predicted_pixels": 9293,
+      "hansen_loss_pixels": 1091,
+      "matched_prediction_pixels": 358,
+      "matched_hansen_pixels": 358,
+      "tolerance_pixels": 0,
+      "precision_change_vs_baseline": 0.02077666266885992,
+      "recall_change_vs_baseline": -0.24656278643446383
+    },
+    {
+      "scenario": "one_pixel_tolerance",
+      "domain": "all valid optical pixels",
+      "screening_filter": "raw screening candidates",
+      "precision": 0.03260684970280215,
+      "recall": 0.6535288725939505,
+      "predicted_pixels": 35330,
+      "hansen_loss_pixels": 1091,
+      "matched_prediction_pixels": 1152,
+      "matched_hansen_pixels": 713,
+      "tolerance_pixels": 1,
+      "precision_change_vs_baseline": 0.014859892442683272,
+      "recall_change_vs_baseline": 0.07882676443629699
+    }
+  ],
+  "definitions": {
+    "baseline_forest_domain_exact": "Pixels with past-stack NDVI >= 0.4; no canopy-cover layer is substituted.",
+    "persistence_filter_exact": "Intersects the saved 2023\u20132026 retrospective persistence candidate vector with Hansen; this is not independent confirmation.",
+    "one_pixel_tolerance": "A predicted pixel is a precision match if it lies within one 8-neighbour pixel of any Hansen loss pixel; a Hansen pixel is a recall match if it lies within one pixel of any predicted pixel. Counts are pixel-based and can be many-to-one."
+  },
+  "limitations": [
+    "Hansen and spectral screening differ in definitions and date windows; their effects cannot be isolated with these data.",
+    "Hansen is a comparison dataset, not field truth; no overall agreement is headlined.",
+    "Baseline forest is approximated by past-composite NDVI >= 0.4, not an independent forest map.",
+    "Persistence is retrospective and shares the annual imagery used by the screening pipeline."
+  ]
+}

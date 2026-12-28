@@ -1,0 +1,5 @@
+scenario,domain,screening_filter,precision,recall,precision_change_vs_baseline,recall_change_vs_baseline,predicted_pixels,hansen_loss_pixels,matched_prediction_pixels,matched_hansen_pixels,tolerance_pixels
+baseline_all_valid_exact,all valid optical pixels,raw screening candidates,0.01774695726011888,0.5747021081576535,,,35330,1091,627,627,0
+baseline_forest_domain_exact,baseline NDVI >= 0.4,raw screening candidates,0.01774695726011888,0.7411347517730497,0.0,0.16643264361539611,35330,846,627,627,0
+persistence_filter_exact,all valid optical pixels,retrospective annual persistence subset,0.0385236199289788,0.3281393217231897,0.02077666266885992,-0.24656278643446383,9293,1091,358,358,0
+one_pixel_tolerance,all valid optical pixels,raw screening candidates,0.03260684970280215,0.6535288725939505,0.014859892442683272,0.07882676443629699,35330,1091,1152,713,1

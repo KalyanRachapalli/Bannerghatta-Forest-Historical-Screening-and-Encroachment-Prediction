@@ -1,0 +1,1715 @@
+{
+  "cohorts": [
+    {
+      "cohort": "2021->2024",
+      "standing_forest_pixels": 17574,
+      "observed_endpoint_pixels": 17574,
+      "models": {
+        "multi_horizon_rf": {
+          "status": "ok",
+          "pixels": 17574,
+          "positives": 557,
+          "area_ha": 175.74,
+          "event_rate": 0.03169454876522135,
+          "pr_auc": 0.09162673248584764,
+          "roc_auc": 0.7492991747928911,
+          "brier_score": 0.03135838187079025,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 879,
+              "precision": 0.12286689419795221,
+              "capture": 0.19389587073608616,
+              "lift": 3.876593893419771
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1758,
+              "precision": 0.10921501706484642,
+              "capture": 0.34470377019748655,
+              "lift": 3.445861238595352
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3515,
+              "precision": 0.09132290184921764,
+              "capture": 0.5763016157989228,
+              "lift": 2.881344124054131
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 879,
+              "precision": 0.12286689419795221,
+              "capture": 0.19389587073608616,
+              "lift": 3.876593893419771
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1758,
+              "precision": 0.10921501706484642,
+              "capture": 0.34470377019748655,
+              "lift": 3.445861238595352
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2637,
+              "precision": 0.10163064087978764,
+              "capture": 0.48114901256732495,
+              "lift": 3.2065653192484525
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3515,
+              "precision": 0.09132290184921764,
+              "capture": 0.5763016157989228,
+              "lift": 2.881344124054131
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4394,
+              "precision": 0.08306781975421029,
+              "capture": 0.6552962298025135,
+              "lift": 2.620886650557436
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5273,
+              "precision": 0.07566849990517732,
+              "capture": 0.7163375224416517,
+              "lift": 2.3874294745665825
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6151,
+              "precision": 0.06681840351162413,
+              "capture": 0.7378815080789947,
+              "lift": 2.108198605589376
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 7030,
+              "precision": 0.061024182076813656,
+              "capture": 0.770197486535009,
+              "lift": 1.9253841576623398
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7909,
+              "precision": 0.05613857630547477,
+              "capture": 0.7971274685816876,
+              "lift": 1.7712375942413172
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8787,
+              "precision": 0.05166723568908615,
+              "capture": 0.8150807899461401,
+              "lift": 1.6301615798922802
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9666,
+              "precision": 0.048210221394578937,
+              "capture": 0.8366247755834829,
+              "lift": 1.5210887446828192
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10545,
+              "precision": 0.045424371740161215,
+              "capture": 0.8599640933572711,
+              "lift": 1.4331919370944224
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11424,
+              "precision": 0.042804621848739496,
+              "capture": 0.8779174147217235,
+              "lift": 1.3505357708613068
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12302,
+              "precision": 0.04096894813851406,
+              "capture": 0.9048473967684022,
+              "lift": 1.2926181231350917
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 13181,
+              "precision": 0.03884379030422578,
+              "capture": 0.9192100538599641,
+              "lift": 1.2255669134765959
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 14060,
+              "precision": 0.03705547652916074,
+              "capture": 0.9353680430879713,
+              "lift": 1.16914352697212
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14938,
+              "precision": 0.03541304056767974,
+              "capture": 0.9497307001795332,
+              "lift": 1.1173227557206533
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15817,
+              "precision": 0.03401403553139028,
+              "capture": 0.9658886894075404,
+              "lift": 1.073182514234565
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16696,
+              "precision": 0.03264254911356013,
+              "capture": 0.9784560143626571,
+              "lift": 1.0299105172741576
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17574,
+              "precision": 0.03169454876522135,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 15479,
+              "mean_probability": 0.021732062941518183,
+              "observed_fraction": 0.021706828606499126
+            },
+            {
+              "bin": 1,
+              "pixels": 1258,
+              "mean_probability": 0.13761512220911176,
+              "observed_fraction": 0.09379968203497616
+            },
+            {
+              "bin": 2,
+              "pixels": 471,
+              "mean_probability": 0.24389473430591824,
+              "observed_fraction": 0.12101910828025478
+            },
+            {
+              "bin": 3,
+              "pixels": 318,
+              "mean_probability": 0.34320001140718215,
+              "observed_fraction": 0.1289308176100629
+            },
+            {
+              "bin": 4,
+              "pixels": 48,
+              "mean_probability": 0.42339822627127105,
+              "observed_fraction": 0.10416666666666667
+            }
+          ]
+        },
+        "three_year_only_rf": {
+          "status": "ok",
+          "pixels": 17574,
+          "positives": 557,
+          "area_ha": 175.74,
+          "event_rate": 0.03169454876522135,
+          "pr_auc": 0.08698229440910422,
+          "roc_auc": 0.7282527378630452,
+          "brier_score": 0.03437054850193904,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 879,
+              "precision": 0.10921501706484642,
+              "capture": 0.17235188509874327,
+              "lift": 3.445861238595352
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1758,
+              "precision": 0.09726962457337884,
+              "capture": 0.30700179533213645,
+              "lift": 3.0689701656239854
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3515,
+              "precision": 0.0887624466571835,
+              "capture": 0.5601436265709157,
+              "lift": 2.800558774781585
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 879,
+              "precision": 0.10921501706484642,
+              "capture": 0.17235188509874327,
+              "lift": 3.445861238595352
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1758,
+              "precision": 0.09726962457337884,
+              "capture": 0.30700179533213645,
+              "lift": 3.0689701656239854
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2637,
+              "precision": 0.09783845278725825,
+              "capture": 0.4631956912028725,
+              "lift": 3.086917359575003
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3515,
+              "precision": 0.0887624466571835,
+              "capture": 0.5601436265709157,
+              "lift": 2.800558774781585
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4394,
+              "precision": 0.08238507055075102,
+              "capture": 0.6499102333931778,
+              "lift": 2.599345116443265
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5273,
+              "precision": 0.07490991845249384,
+              "capture": 0.7091561938958707,
+              "lift": 2.3634953444957394
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6151,
+              "precision": 0.06551780198341733,
+              "capture": 0.7235188509874326,
+              "lift": 2.0671631096168337
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 7030,
+              "precision": 0.05874822190611664,
+              "capture": 0.7414721723518851,
+              "lift": 1.8535749583089658
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7909,
+              "precision": 0.05449487925148565,
+              "capture": 0.7737881508078994,
+              "lift": 1.719377034049567
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8787,
+              "precision": 0.0501877773984295,
+              "capture": 0.7917414721723519,
+              "lift": 1.583482944344704
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9666,
+              "precision": 0.04665839023380923,
+              "capture": 0.8096947935368043,
+              "lift": 1.4721266606265053
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10545,
+              "precision": 0.043717401612138454,
+              "capture": 0.8276481149012568,
+              "lift": 1.3793350375793918
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11424,
+              "precision": 0.041666666666666664,
+              "capture": 0.8545780969479354,
+              "lift": 1.3146319569120288
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12302,
+              "precision": 0.03966834661030727,
+              "capture": 0.8761220825852782,
+              "lift": 1.2515826271625494
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 13181,
+              "precision": 0.037781655413094604,
+              "capture": 0.8940754039497307,
+              "lift": 1.1920553181862201
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 14060,
+              "precision": 0.0360597439544808,
+              "capture": 0.9102333931777379,
+              "lift": 1.137727002255019
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14938,
+              "precision": 0.03474360690855536,
+              "capture": 0.9317773788150808,
+              "lift": 1.096201342569034
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15817,
+              "precision": 0.033318581273313524,
+              "capture": 0.9461400359066428,
+              "lift": 1.0512401208208473
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16696,
+              "precision": 0.03222328701485386,
+              "capture": 0.9658886894075404,
+              "lift": 1.016682308795407
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17574,
+              "precision": 0.03169454876522135,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 12908,
+              "mean_probability": 0.016205514984263106,
+              "observed_fraction": 0.014099783080260303
+            },
+            {
+              "bin": 1,
+              "pixels": 2883,
+              "mean_probability": 0.14963553850857675,
+              "observed_fraction": 0.0693721817551162
+            },
+            {
+              "bin": 2,
+              "pixels": 1269,
+              "mean_probability": 0.23927782237489242,
+              "observed_fraction": 0.08904649330181245
+            },
+            {
+              "bin": 3,
+              "pixels": 382,
+              "mean_probability": 0.34755472953066047,
+              "observed_fraction": 0.112565445026178
+            },
+            {
+              "bin": 4,
+              "pixels": 132,
+              "mean_probability": 0.42870692606237615,
+              "observed_fraction": 0.14393939393939395
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "2022->2025",
+      "standing_forest_pixels": 17375,
+      "observed_endpoint_pixels": 17375,
+      "models": {
+        "multi_horizon_rf": {
+          "status": "ok",
+          "pixels": 17375,
+          "positives": 544,
+          "area_ha": 173.75,
+          "event_rate": 0.03130935251798561,
+          "pr_auc": 0.09026863455185331,
+          "roc_auc": 0.7464592864357436,
+          "brier_score": 0.03139909584848586,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 869,
+              "precision": 0.12428078250863062,
+              "capture": 0.19852941176470587,
+              "lift": 3.9694459486901783
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1738,
+              "precision": 0.11047180667433831,
+              "capture": 0.35294117647058826,
+              "lift": 3.5283963988357137
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3475,
+              "precision": 0.09266187050359712,
+              "capture": 0.5919117647058824,
+              "lift": 2.9595588235294117
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 869,
+              "precision": 0.12428078250863062,
+              "capture": 0.19852941176470587,
+              "lift": 3.9694459486901783
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1738,
+              "precision": 0.11047180667433831,
+              "capture": 0.35294117647058826,
+              "lift": 3.5283963988357137
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2607,
+              "precision": 0.1001150747986191,
+              "capture": 0.4797794117647059,
+              "lift": 3.1976092364448654
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3475,
+              "precision": 0.09266187050359712,
+              "capture": 0.5919117647058824,
+              "lift": 2.9595588235294117
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4344,
+              "precision": 0.08241252302025782,
+              "capture": 0.6580882352941176,
+              "lift": 2.6322014475679776
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5213,
+              "precision": 0.07481296758104738,
+              "capture": 0.7169117647058824,
+              "lift": 2.389476675957166
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6082,
+              "precision": 0.06609667872410391,
+              "capture": 0.7389705882352942,
+              "lift": 2.1110841779987233
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 6950,
+              "precision": 0.05985611510791367,
+              "capture": 0.7647058823529411,
+              "lift": 1.911764705882353
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7819,
+              "precision": 0.05461056401074306,
+              "capture": 0.7849264705882353,
+              "lift": 1.7442252751593026
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8688,
+              "precision": 0.05064456721915286,
+              "capture": 0.8088235294117647,
+              "lift": 1.617553962192612
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9557,
+              "precision": 0.047085905618918074,
+              "capture": 0.8272058823529411,
+              "lift": 1.5038926656777603
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10425,
+              "precision": 0.04431654676258993,
+              "capture": 0.8492647058823529,
+              "lift": 1.4154411764705883
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11294,
+              "precision": 0.042057729768018415,
+              "capture": 0.8731617647058824,
+              "lift": 1.3432960564693381
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12163,
+              "precision": 0.03995724738962427,
+              "capture": 0.8933823529411765,
+              "lift": 1.2762080393285327
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 13032,
+              "precision": 0.03806015960712093,
+              "capture": 0.9117647058823529,
+              "lift": 1.2156163109811144
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 13900,
+              "precision": 0.03669064748201439,
+              "capture": 0.9375,
+              "lift": 1.171875
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14769,
+              "precision": 0.034938045906967294,
+              "capture": 0.9485294117647058,
+              "lift": 1.1158980655028616
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15638,
+              "precision": 0.0333162808543292,
+              "capture": 0.9577205882352942,
+              "lift": 1.064099962948474
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16507,
+              "precision": 0.03228933179863088,
+              "capture": 0.9797794117647058,
+              "lift": 1.0312998897081096
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17375,
+              "precision": 0.03130935251798561,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 15305,
+              "mean_probability": 0.021542824400268126,
+              "observed_fraction": 0.020973538059457692
+            },
+            {
+              "bin": 1,
+              "pixels": 1213,
+              "mean_probability": 0.1361294312101237,
+              "observed_fraction": 0.09563066776586975
+            },
+            {
+              "bin": 2,
+              "pixels": 462,
+              "mean_probability": 0.2438947697274201,
+              "observed_fraction": 0.13203463203463203
+            },
+            {
+              "bin": 3,
+              "pixels": 271,
+              "mean_probability": 0.34929722279200687,
+              "observed_fraction": 0.1033210332103321
+            },
+            {
+              "bin": 4,
+              "pixels": 121,
+              "mean_probability": 0.4344108921420091,
+              "observed_fraction": 0.1487603305785124
+            },
+            {
+              "bin": 5,
+              "pixels": 3,
+              "mean_probability": 0.5074636703542751,
+              "observed_fraction": 0.0
+            }
+          ]
+        },
+        "three_year_only_rf": {
+          "status": "ok",
+          "pixels": 17375,
+          "positives": 544,
+          "area_ha": 173.75,
+          "event_rate": 0.03130935251798561,
+          "pr_auc": 0.08230740764408724,
+          "roc_auc": 0.7235379197873671,
+          "brier_score": 0.034070382290969946,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 869,
+              "precision": 0.10701956271576525,
+              "capture": 0.17095588235294118,
+              "lift": 3.4181340113720977
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1738,
+              "precision": 0.1001150747986191,
+              "capture": 0.31985294117647056,
+              "lift": 3.1976092364448654
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3475,
+              "precision": 0.0897841726618705,
+              "capture": 0.5735294117647058,
+              "lift": 2.8676470588235294
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 869,
+              "precision": 0.10701956271576525,
+              "capture": 0.17095588235294118,
+              "lift": 3.4181340113720977
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1738,
+              "precision": 0.1001150747986191,
+              "capture": 0.31985294117647056,
+              "lift": 3.1976092364448654
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2607,
+              "precision": 0.09973149213655542,
+              "capture": 0.47794117647058826,
+              "lift": 3.1853578600600194
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3475,
+              "precision": 0.0897841726618705,
+              "capture": 0.5735294117647058,
+              "lift": 2.8676470588235294
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4344,
+              "precision": 0.08218232044198895,
+              "capture": 0.65625,
+              "lift": 2.624848929558011
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5213,
+              "precision": 0.07270285823901784,
+              "capture": 0.6966911764705882,
+              "lift": 2.3220811799686305
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6082,
+              "precision": 0.06412364353830977,
+              "capture": 0.7169117647058824,
+              "lift": 2.048066739849508
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 6950,
+              "precision": 0.05712230215827338,
+              "capture": 0.7297794117647058,
+              "lift": 1.8244485294117647
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7819,
+              "precision": 0.053587415270494945,
+              "capture": 0.7702205882352942,
+              "lift": 1.711546581479503
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8688,
+              "precision": 0.04880294659300184,
+              "capture": 0.7794117647058824,
+              "lift": 1.5587338181128805
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9557,
+              "precision": 0.04541174008580098,
+              "capture": 0.7977941176470589,
+              "lift": 1.4504209264536618
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10425,
+              "precision": 0.04249400479616307,
+              "capture": 0.8143382352941176,
+              "lift": 1.3572303921568627
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11294,
+              "precision": 0.04064104834425358,
+              "capture": 0.84375,
+              "lift": 1.2980481893040552
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12163,
+              "precision": 0.03839513277974184,
+              "capture": 0.8584558823529411,
+              "lift": 1.226315132441203
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 13032,
+              "precision": 0.03690914671577655,
+              "capture": 0.8841911764705882,
+              "lift": 1.1788537209312824
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 13900,
+              "precision": 0.035323741007194244,
+              "capture": 0.9025735294117647,
+              "lift": 1.1282169117647058
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14769,
+              "precision": 0.03439637077662672,
+              "capture": 0.9338235294117647,
+              "lift": 1.0985973203012669
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15638,
+              "precision": 0.03293260007673616,
+              "capture": 0.9466911764705882,
+              "lift": 1.0518454528185492
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16507,
+              "precision": 0.03186526927969952,
+              "capture": 0.9669117647058824,
+              "lift": 1.01775561348305
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17375,
+              "precision": 0.03130935251798561,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 12728,
+              "mean_probability": 0.015728136477487928,
+              "observed_fraction": 0.013827781269641735
+            },
+            {
+              "bin": 1,
+              "pixels": 2906,
+              "mean_probability": 0.14960637099719856,
+              "observed_fraction": 0.06675843083275981
+            },
+            {
+              "bin": 2,
+              "pixels": 1250,
+              "mean_probability": 0.2387740309143735,
+              "observed_fraction": 0.0976
+            },
+            {
+              "bin": 3,
+              "pixels": 367,
+              "mean_probability": 0.3472056540797727,
+              "observed_fraction": 0.1008174386920981
+            },
+            {
+              "bin": 4,
+              "pixels": 124,
+              "mean_probability": 0.4273539313884959,
+              "observed_fraction": 0.12096774193548387
+            }
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "2023->2026",
+      "standing_forest_pixels": 17187,
+      "observed_endpoint_pixels": 17187,
+      "models": {
+        "multi_horizon_rf": {
+          "status": "ok",
+          "pixels": 17187,
+          "positives": 507,
+          "area_ha": 171.87,
+          "event_rate": 0.029499039972071914,
+          "pr_auc": 0.08708479868238207,
+          "roc_auc": 0.7491095880691897,
+          "brier_score": 0.03056355797189971,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 860,
+              "precision": 0.12209302325581395,
+              "capture": 0.20710059171597633,
+              "lift": 4.138881243979634
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1719,
+              "precision": 0.1070389761489238,
+              "capture": 0.3629191321499014,
+              "lift": 3.628557954776239
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3438,
+              "precision": 0.08551483420593368,
+              "capture": 0.5798816568047337,
+              "lift": 2.898902279087539
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 860,
+              "precision": 0.12209302325581395,
+              "capture": 0.20710059171597633,
+              "lift": 4.138881243979634
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1719,
+              "precision": 0.1070389761489238,
+              "capture": 0.3629191321499014,
+              "lift": 3.628557954776239
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2579,
+              "precision": 0.09538580845288872,
+              "capture": 0.48520710059171596,
+              "lift": 3.2335224652461507
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3438,
+              "precision": 0.08551483420593368,
+              "capture": 0.5798816568047337,
+              "lift": 2.898902279087539
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4297,
+              "precision": 0.07586688387246916,
+              "capture": 0.6429980276134122,
+              "lift": 2.571842471629443
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5157,
+              "precision": 0.06903238316850882,
+              "capture": 0.7021696252465484,
+              "lift": 2.340156941848444
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6016,
+              "precision": 0.06233377659574468,
+              "capture": 0.7396449704142012,
+              "lift": 2.113078142704268
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 6875,
+              "precision": 0.05629090909090909,
+              "capture": 0.7633136094674556,
+              "lift": 1.908228509951587
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7735,
+              "precision": 0.0513251454427925,
+              "capture": 0.7830374753451677,
+              "lift": 1.7398920606021198
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8594,
+              "precision": 0.04759134279730044,
+              "capture": 0.8067061143984221,
+              "lift": 1.613318360270617
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9453,
+              "precision": 0.04453612609753518,
+              "capture": 0.8303747534516766,
+              "lift": 1.5097483219691068
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10313,
+              "precision": 0.042082808106273635,
+              "capture": 0.8560157790927022,
+              "lift": 1.426582293732791
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11172,
+              "precision": 0.0397422126745435,
+              "capture": 0.8757396449704142,
+              "lift": 1.3472374935648506
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12031,
+              "precision": 0.038151442107887956,
+              "capture": 0.9053254437869822,
+              "lift": 1.2933113126395865
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 12891,
+              "precision": 0.03622682491660849,
+              "capture": 0.9211045364891519,
+              "lift": 1.228067928681953
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 13750,
+              "precision": 0.034763636363636365,
+              "capture": 0.9428007889546351,
+              "lift": 1.1784667025282412
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14609,
+              "precision": 0.03333561503182969,
+              "capture": 0.960552268244576,
+              "lift": 1.1300576243630314
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15469,
+              "precision": 0.03199948283664102,
+              "capture": 0.9763313609467456,
+              "lift": 1.084763533556902
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16328,
+              "precision": 0.030560999510044096,
+              "capture": 0.9842209072978304,
+              "lift": 1.0359997999588322
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17187,
+              "precision": 0.029499039972071914,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 15150,
+              "mean_probability": 0.022759886448538064,
+              "observed_fraction": 0.019471947194719473
+            },
+            {
+              "bin": 1,
+              "pixels": 1132,
+              "mean_probability": 0.13633360133087907,
+              "observed_fraction": 0.0892226148409894
+            },
+            {
+              "bin": 2,
+              "pixels": 438,
+              "mean_probability": 0.24656478586556957,
+              "observed_fraction": 0.12557077625570776
+            },
+            {
+              "bin": 3,
+              "pixels": 248,
+              "mean_probability": 0.3499625659542102,
+              "observed_fraction": 0.125
+            },
+            {
+              "bin": 4,
+              "pixels": 172,
+              "mean_probability": 0.43889601350731156,
+              "observed_fraction": 0.10465116279069768
+            },
+            {
+              "bin": 5,
+              "pixels": 47,
+              "mean_probability": 0.5276848869603571,
+              "observed_fraction": 0.14893617021276595
+            }
+          ]
+        },
+        "three_year_only_rf": {
+          "status": "ok",
+          "pixels": 17187,
+          "positives": 507,
+          "area_ha": 171.87,
+          "event_rate": 0.029499039972071914,
+          "pr_auc": 0.08325582779806713,
+          "roc_auc": 0.7205134117558025,
+          "brier_score": 0.03260669447022364,
+          "top_area": {
+            "5": {
+              "fraction": 0.05,
+              "selected_pixels": 860,
+              "precision": 0.11744186046511627,
+              "capture": 0.1992110453648915,
+              "lift": 3.9812095775423146
+            },
+            "10": {
+              "fraction": 0.1,
+              "selected_pixels": 1719,
+              "precision": 0.0924956369982548,
+              "capture": 0.3136094674556213,
+              "lift": 3.1355473630946853
+            },
+            "20": {
+              "fraction": 0.2,
+              "selected_pixels": 3438,
+              "precision": 0.08376963350785341,
+              "capture": 0.5680473372781065,
+              "lift": 2.8397410080857526
+            }
+          },
+          "gain_lift": [
+            {
+              "fraction": 0.05,
+              "selected_pixels": 860,
+              "precision": 0.11744186046511627,
+              "capture": 0.1992110453648915,
+              "lift": 3.9812095775423146
+            },
+            {
+              "fraction": 0.1,
+              "selected_pixels": 1719,
+              "precision": 0.0924956369982548,
+              "capture": 0.3136094674556213,
+              "lift": 3.1355473630946853
+            },
+            {
+              "fraction": 0.15,
+              "selected_pixels": 2579,
+              "precision": 0.09383481969755719,
+              "capture": 0.47731755424063116,
+              "lift": 3.180944864185238
+            },
+            {
+              "fraction": 0.2,
+              "selected_pixels": 3438,
+              "precision": 0.08376963350785341,
+              "capture": 0.5680473372781065,
+              "lift": 2.8397410080857526
+            },
+            {
+              "fraction": 0.25,
+              "selected_pixels": 4297,
+              "precision": 0.07749592739120316,
+              "capture": 0.6568047337278107,
+              "lift": 2.627066082983449
+            },
+            {
+              "fraction": 0.3,
+              "selected_pixels": 5157,
+              "precision": 0.06709327128175295,
+              "capture": 0.6824457593688363,
+              "lift": 2.2744221962909035
+            },
+            {
+              "fraction": 0.35,
+              "selected_pixels": 6016,
+              "precision": 0.05934175531914894,
+              "capture": 0.7041420118343196,
+              "lift": 2.011650391854463
+            },
+            {
+              "fraction": 0.4,
+              "selected_pixels": 6875,
+              "precision": 0.05352727272727273,
+              "capture": 0.7258382642998028,
+              "lift": 1.8145428725121033
+            },
+            {
+              "fraction": 0.45,
+              "selected_pixels": 7735,
+              "precision": 0.04925662572721396,
+              "capture": 0.7514792899408284,
+              "lift": 1.6697704662201704
+            },
+            {
+              "fraction": 0.5,
+              "selected_pixels": 8594,
+              "precision": 0.04561321852455201,
+              "capture": 0.7731755424063116,
+              "lift": 1.5462611179121803
+            },
+            {
+              "fraction": 0.55,
+              "selected_pixels": 9453,
+              "precision": 0.041574103459219296,
+              "capture": 0.7751479289940828,
+              "lift": 1.4093375072063157
+            },
+            {
+              "fraction": 0.6,
+              "selected_pixels": 10313,
+              "precision": 0.03927082323281295,
+              "capture": 0.7988165680473372,
+              "lift": 1.3312576704188486
+            },
+            {
+              "fraction": 0.65,
+              "selected_pixels": 11172,
+              "precision": 0.03768349445041174,
+              "capture": 0.8303747534516766,
+              "lift": 1.2774481639432478
+            },
+            {
+              "fraction": 0.7,
+              "selected_pixels": 12031,
+              "precision": 0.03648906990275123,
+              "capture": 0.8658777120315582,
+              "lift": 1.2369578785376436
+            },
+            {
+              "fraction": 0.75,
+              "selected_pixels": 12891,
+              "precision": 0.03483050190055077,
+              "capture": 0.8856015779092702,
+              "lift": 1.180733404664233
+            },
+            {
+              "fraction": 0.8,
+              "selected_pixels": 13750,
+              "precision": 0.03367272727272727,
+              "capture": 0.9132149901380671,
+              "lift": 1.1414855298547606
+            },
+            {
+              "fraction": 0.85,
+              "selected_pixels": 14609,
+              "precision": 0.03217194879868574,
+              "capture": 0.9270216962524654,
+              "lift": 1.0906100276193529
+            },
+            {
+              "fraction": 0.9,
+              "selected_pixels": 15469,
+              "precision": 0.031029801538560994,
+              "capture": 0.9467455621301775,
+              "lift": 1.051891911327905
+            },
+            {
+              "fraction": 0.95,
+              "selected_pixels": 16328,
+              "precision": 0.030071043606075452,
+              "capture": 0.9684418145956607,
+              "lift": 1.0193905847290312
+            },
+            {
+              "fraction": 1.0,
+              "selected_pixels": 17187,
+              "precision": 0.029499039972071914,
+              "capture": 1.0,
+              "lift": 1.0
+            }
+          ],
+          "reliability": [
+            {
+              "bin": 0,
+              "pixels": 12614,
+              "mean_probability": 0.015073844785267666,
+              "observed_fraction": 0.013318534961154272
+            },
+            {
+              "bin": 1,
+              "pixels": 2886,
+              "mean_probability": 0.14927650530587427,
+              "observed_fraction": 0.06375606375606375
+            },
+            {
+              "bin": 2,
+              "pixels": 1198,
+              "mean_probability": 0.2388222992349608,
+              "observed_fraction": 0.07846410684474124
+            },
+            {
+              "bin": 3,
+              "pixels": 358,
+              "mean_probability": 0.34669943653927116,
+              "observed_fraction": 0.12011173184357542
+            },
+            {
+              "bin": 4,
+              "pixels": 131,
+              "mean_probability": 0.4273938027099393,
+              "observed_fraction": 0.13740458015267176
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "multi_horizon_rf": {
+      "status": "ok",
+      "pixels": 52136,
+      "positives": 1608,
+      "area_ha": 521.36,
+      "event_rate": 0.030842412152831056,
+      "pr_auc": 0.08889168107043542,
+      "roc_auc": 0.7481148019698057,
+      "brier_score": 0.03110993094742298,
+      "top_area": {
+        "5": {
+          "fraction": 0.05,
+          "selected_pixels": 2607,
+          "precision": 0.12313003452243959,
+          "capture": 0.19962686567164178,
+          "lift": 3.992231019814621
+        },
+        "10": {
+          "fraction": 0.1,
+          "selected_pixels": 5214,
+          "precision": 0.10912926735711546,
+          "capture": 0.35385572139303484,
+          "lift": 3.538285748091152
+        },
+        "20": {
+          "fraction": 0.2,
+          "selected_pixels": 10428,
+          "precision": 0.08995013425393172,
+          "capture": 0.5833333333333334,
+          "lift": 2.9164429101137963
+        }
+      },
+      "gain_lift": [
+        {
+          "fraction": 0.05,
+          "selected_pixels": 2607,
+          "precision": 0.12313003452243959,
+          "capture": 0.19962686567164178,
+          "lift": 3.992231019814621
+        },
+        {
+          "fraction": 0.1,
+          "selected_pixels": 5214,
+          "precision": 0.10912926735711546,
+          "capture": 0.35385572139303484,
+          "lift": 3.538285748091152
+        },
+        {
+          "fraction": 0.15,
+          "selected_pixels": 7821,
+          "precision": 0.09973149213655542,
+          "capture": 0.48507462686567165,
+          "lift": 3.2335827574822473
+        },
+        {
+          "fraction": 0.2,
+          "selected_pixels": 10428,
+          "precision": 0.08995013425393172,
+          "capture": 0.5833333333333334,
+          "lift": 2.9164429101137963
+        },
+        {
+          "fraction": 0.25,
+          "selected_pixels": 13034,
+          "precision": 0.08048181678686513,
+          "capture": 0.652363184079602,
+          "lift": 2.609452736318408
+        },
+        {
+          "fraction": 0.3,
+          "selected_pixels": 15641,
+          "precision": 0.07326897257208619,
+          "capture": 0.7126865671641791,
+          "lift": 2.3755915136929637
+        },
+        {
+          "fraction": 0.35,
+          "selected_pixels": 18248,
+          "precision": 0.06526742656729505,
+          "capture": 0.7406716417910447,
+          "lift": 2.1161583031794122
+        },
+        {
+          "fraction": 0.4,
+          "selected_pixels": 20855,
+          "precision": 0.05864301126828099,
+          "capture": 0.7605721393034826,
+          "lift": 1.9013756439571503
+        },
+        {
+          "fraction": 0.45,
+          "selected_pixels": 23462,
+          "precision": 0.053916972125138525,
+          "capture": 0.7866915422885572,
+          "lift": 1.748143817609591
+        },
+        {
+          "fraction": 0.5,
+          "selected_pixels": 26068,
+          "precision": 0.05017646156206844,
+          "capture": 0.8134328358208955,
+          "lift": 1.626865671641791
+        },
+        {
+          "fraction": 0.55,
+          "selected_pixels": 28675,
+          "precision": 0.04673060156931125,
+          "capture": 0.8333333333333334,
+          "lift": 1.515140947399012
+        },
+        {
+          "fraction": 0.6,
+          "selected_pixels": 31282,
+          "precision": 0.04395499009014769,
+          "capture": 0.8550995024875622,
+          "lift": 1.4251476140173756
+        },
+        {
+          "fraction": 0.65,
+          "selected_pixels": 33889,
+          "precision": 0.041547404762607335,
+          "capture": 0.8756218905472637,
+          "lift": 1.3470867504373731
+        },
+        {
+          "fraction": 0.7,
+          "selected_pixels": 36496,
+          "precision": 0.0396755808855765,
+          "capture": 0.900497512437811,
+          "lift": 1.2863968190612043
+        },
+        {
+          "fraction": 0.75,
+          "selected_pixels": 39102,
+          "precision": 0.037849726356708094,
+          "capture": 0.9203980099502488,
+          "lift": 1.2271973466003316
+        },
+        {
+          "fraction": 0.8,
+          "selected_pixels": 41709,
+          "precision": 0.03603538804574552,
+          "capture": 0.9347014925373134,
+          "lift": 1.1683712631548435
+        },
+        {
+          "fraction": 0.85,
+          "selected_pixels": 44316,
+          "precision": 0.03461503745825435,
+          "capture": 0.9539800995024875,
+          "lift": 1.1223193985842965
+        },
+        {
+          "fraction": 0.9,
+          "selected_pixels": 46923,
+          "precision": 0.03296890650640411,
+          "capture": 0.9620646766169154,
+          "lift": 1.0689470830956995
+        },
+        {
+          "fraction": 0.95,
+          "selected_pixels": 49530,
+          "precision": 0.03183928931960428,
+          "capture": 0.9807213930348259,
+          "lift": 1.0323216343077666
+        },
+        {
+          "fraction": 1.0,
+          "selected_pixels": 52136,
+          "precision": 0.030842412152831056,
+          "capture": 1.0,
+          "lift": 1.0
+        }
+      ],
+      "reliability": [
+        {
+          "bin": 0,
+          "pixels": 45934,
+          "mean_probability": 0.022008007392287254,
+          "observed_fraction": 0.02072538860103627
+        },
+        {
+          "bin": 1,
+          "pixels": 3603,
+          "mean_probability": 0.13671231269836426,
+          "observed_fraction": 0.09297807382736609
+        },
+        {
+          "bin": 2,
+          "pixels": 1371,
+          "mean_probability": 0.24474774301052094,
+          "observed_fraction": 0.1261852662290299
+        },
+        {
+          "bin": 3,
+          "pixels": 837,
+          "mean_probability": 0.3471778631210327,
+          "observed_fraction": 0.11947431302270012
+        },
+        {
+          "bin": 4,
+          "pixels": 341,
+          "mean_probability": 0.4351229965686798,
+          "observed_fraction": 0.12023460410557185
+        },
+        {
+          "bin": 5,
+          "pixels": 50,
+          "mean_probability": 0.5264716148376465,
+          "observed_fraction": 0.14
+        }
+      ]
+    },
+    "three_year_only_rf": {
+      "status": "ok",
+      "pixels": 52136,
+      "positives": 1608,
+      "area_ha": 521.36,
+      "event_rate": 0.030842412152831056,
+      "pr_auc": 0.08376756121968576,
+      "roc_auc": 0.724190883819109,
+      "brier_score": 0.033689044415950775,
+      "top_area": {
+        "5": {
+          "fraction": 0.05,
+          "selected_pixels": 2607,
+          "precision": 0.11162255466052934,
+          "capture": 0.18097014925373134,
+          "lift": 3.6191253170282076
+        },
+        "10": {
+          "fraction": 0.1,
+          "selected_pixels": 5214,
+          "precision": 0.09723820483314154,
+          "capture": 0.31529850746268656,
+          "lift": 3.152743188545191
+        },
+        "20": {
+          "fraction": 0.2,
+          "selected_pixels": 10428,
+          "precision": 0.08736095128500192,
+          "capture": 0.5665422885572139,
+          "lift": 2.832494126986853
+        }
+      },
+      "gain_lift": [
+        {
+          "fraction": 0.05,
+          "selected_pixels": 2607,
+          "precision": 0.11162255466052934,
+          "capture": 0.18097014925373134,
+          "lift": 3.6191253170282076
+        },
+        {
+          "fraction": 0.1,
+          "selected_pixels": 5214,
+          "precision": 0.09723820483314154,
+          "capture": 0.31529850746268656,
+          "lift": 3.152743188545191
+        },
+        {
+          "fraction": 0.15,
+          "selected_pixels": 7821,
+          "precision": 0.09742999616417337,
+          "capture": 0.47388059701492535,
+          "lift": 3.1589616169249646
+        },
+        {
+          "fraction": 0.2,
+          "selected_pixels": 10428,
+          "precision": 0.08736095128500192,
+          "capture": 0.5665422885572139,
+          "lift": 2.832494126986853
+        },
+        {
+          "fraction": 0.25,
+          "selected_pixels": 13034,
+          "precision": 0.08086542887831824,
+          "capture": 0.6554726368159204,
+          "lift": 2.6218905472636815
+        },
+        {
+          "fraction": 0.3,
+          "selected_pixels": 15641,
+          "precision": 0.07167060929608081,
+          "capture": 0.697139303482587,
+          "lift": 2.3237679640923314
+        },
+        {
+          "fraction": 0.35,
+          "selected_pixels": 18248,
+          "precision": 0.06302060499780798,
+          "capture": 0.7151741293532339,
+          "lift": 2.0433098645309187
+        },
+        {
+          "fraction": 0.4,
+          "selected_pixels": 20855,
+          "precision": 0.05648525533445217,
+          "capture": 0.7325870646766169,
+          "lift": 1.831414970222014
+        },
+        {
+          "fraction": 0.45,
+          "selected_pixels": 23462,
+          "precision": 0.0525530645298781,
+          "capture": 0.7667910447761194,
+          "lift": 1.7039219977174906
+        },
+        {
+          "fraction": 0.5,
+          "selected_pixels": 26068,
+          "precision": 0.04814331747736689,
+          "capture": 0.7804726368159204,
+          "lift": 1.5609452736318408
+        },
+        {
+          "fraction": 0.55,
+          "selected_pixels": 28675,
+          "precision": 0.0447079337401918,
+          "capture": 0.7972636815920398,
+          "lift": 1.4495602198250248
+        },
+        {
+          "fraction": 0.6,
+          "selected_pixels": 31282,
+          "precision": 0.04178121603478038,
+          "capture": 0.8128109452736318,
+          "lift": 1.3546675865605162
+        },
+        {
+          "fraction": 0.65,
+          "selected_pixels": 33889,
+          "precision": 0.03995396736404143,
+          "capture": 0.8420398009950248,
+          "lift": 1.2954229119973035
+        },
+        {
+          "fraction": 0.7,
+          "selected_pixels": 36496,
+          "precision": 0.03805896536606752,
+          "capture": 0.8638059701492538,
+          "lift": 1.23398147905802
+        },
+        {
+          "fraction": 0.75,
+          "selected_pixels": 39102,
+          "precision": 0.036494296966907064,
+          "capture": 0.8874378109452736,
+          "lift": 1.1832504145936982
+        },
+        {
+          "fraction": 0.8,
+          "selected_pixels": 41709,
+          "precision": 0.03502841113428756,
+          "capture": 0.9085820895522388,
+          "lift": 1.135722165980856
+        },
+        {
+          "fraction": 0.85,
+          "selected_pixels": 44316,
+          "precision": 0.033734994133044496,
+          "capture": 0.929726368159204,
+          "lift": 1.0937858545524926
+        },
+        {
+          "fraction": 0.9,
+          "selected_pixels": 46923,
+          "precision": 0.032563987809816085,
+          "capture": 0.9502487562189055,
+          "lift": 1.0558184505302062
+        },
+        {
+          "fraction": 0.95,
+          "selected_pixels": 49530,
+          "precision": 0.031455683424187364,
+          "capture": 0.9689054726368159,
+          "lift": 1.019884024255866
+        },
+        {
+          "fraction": 1.0,
+          "selected_pixels": 52136,
+          "precision": 0.030842412152831056,
+          "capture": 1.0,
+          "lift": 1.0
+        }
+      ],
+      "reliability": [
+        {
+          "bin": 0,
+          "pixels": 38250,
+          "mean_probability": 0.01567346416413784,
+          "observed_fraction": 0.013751633986928104
+        },
+        {
+          "bin": 1,
+          "pixels": 8675,
+          "mean_probability": 0.1495063155889511,
+          "observed_fraction": 0.06662824207492796
+        },
+        {
+          "bin": 2,
+          "pixels": 3717,
+          "mean_probability": 0.2389615923166275,
+          "observed_fraction": 0.08851224105461393
+        },
+        {
+          "bin": 3,
+          "pixels": 1107,
+          "mean_probability": 0.3471623957157135,
+          "observed_fraction": 0.1111111111111111
+        },
+        {
+          "bin": 4,
+          "pixels": 387,
+          "mean_probability": 0.42782893776893616,
+          "observed_fraction": 0.1343669250645995
+        }
+      ]
+    }
+  },
+  "selected_parameters": {
+    "n_estimators": 500,
+    "max_depth": 10,
+    "min_samples_leaf": 16,
+    "max_features": 0.8,
+    "class_weight": null
+  },
+  "three_year_only_parameters": {
+    "n_estimators": 500,
+    "max_depth": 10,
+    "min_samples_leaf": 16,
+    "max_features": 0.8,
+    "class_weight": null
+  }
+}
