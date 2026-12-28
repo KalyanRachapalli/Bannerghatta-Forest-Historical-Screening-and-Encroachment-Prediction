@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "aoi_boundaries",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "fixture_extent" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 77.57026213028, 12.77874068050399 ], [ 77.57026213028, 12.790189290111057 ], [ 77.558363730501483, 12.790189290111057 ], [ 77.558363730501483, 12.77874068050399 ], [ 77.57026213028, 12.77874068050399 ] ] ] } }
+]
+}

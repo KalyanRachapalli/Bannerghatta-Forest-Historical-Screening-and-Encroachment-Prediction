@@ -1,0 +1,5 @@
+{
+  "source": "COPERNICUS/S2_SR_HARMONIZED",
+  "date_window": "2023-01-31 +/- 15 day composite",
+  "note": "A 64x64 clipped real imagery tile retained for offline file/health checks. Repeated as two dates solely to satisfy the app artifact schema; it is not an independent validation dataset."
+}

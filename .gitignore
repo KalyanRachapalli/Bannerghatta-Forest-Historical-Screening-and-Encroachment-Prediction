@@ -1,0 +1,32 @@
+.venv/
+venv/
+work/
+cache/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Downloaded geospatial data and generated local runs
+/data/bannerghatta_local/
+/outputs/local_runs/
+
+# Local notification state and logs
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.log.*
+
+# Generated maps and the CCA report stay local
+outputs/
+docs/cca_report/
