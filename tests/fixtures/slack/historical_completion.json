@@ -1,0 +1,53 @@
+{
+  "purpose": "alerts",
+  "message": {
+    "text": "Historical screening completed · 2021–2026. Historical screening. Verify on the ground.",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Historical screening completed · 2021–2026"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Duration unavailable\nTree-to-built candidates  1,494.72 ha\nCandidate patches  6,720\nArea observed in both periods  119,067.1 ha"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Independent field validation metrics are unavailable.\nField verification and official boundary/land records are required before any action."
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "plain_text",
+            "text": "Historical screening. Verify on the ground."
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "elements": [
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Open in dashboard"
+            },
+            "url": "https://forest.example/dashboard/?workflow=historical&start=2021&end=2026#historical",
+            "action_id": "open_dashboard"
+          }
+        ]
+      }
+    ]
+  },
+  "attachments": []
+}

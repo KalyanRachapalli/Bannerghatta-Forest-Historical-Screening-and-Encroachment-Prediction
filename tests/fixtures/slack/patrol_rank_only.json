@@ -1,0 +1,60 @@
+{
+  "purpose": "patrol",
+  "message": {
+    "text": "High Risk patrol digest · 2026–2029. Synthetic demonstration. Forecast scenario estimate. Verify on the ground.",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "High Risk patrol digest · 2026–2029"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "```\nPriority\n       1\n       2\n       3\n       4\n```"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Independent holdout metrics are unavailable. Model validation is unavailable."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Field verification and official boundary/land records are required before any action."
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "plain_text",
+            "text": "Synthetic demonstration. Forecast scenario estimate. Verify on the ground."
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "elements": [
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Open map"
+            },
+            "url": "https://forest.example/dashboard/?workflow=forecast&start=2026&end=2029#patrol",
+            "action_id": "open_dashboard"
+          }
+        ]
+      }
+    ]
+  },
+  "attachments": []
+}

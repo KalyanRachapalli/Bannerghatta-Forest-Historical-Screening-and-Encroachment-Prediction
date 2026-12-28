@@ -1,0 +1,12 @@
+{
+  "inference": [
+    2026,
+    2029
+  ],
+  "stats": {
+    "standing_forest_ha": 100.5,
+    "high_risk_ha": 10.25,
+    "high_priority_zones": 2
+  },
+  "provenance": "SYNTHETIC"
+}

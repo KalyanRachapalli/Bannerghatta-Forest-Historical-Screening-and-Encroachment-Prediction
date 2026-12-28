@@ -1,0 +1,29 @@
+name: Offline pipeline checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-synthetic-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Install static check tools
+        run: python -m pip install ruff mypy
+      - name: Ruff checks for core pure modules
+        run: ruff check config.py feature_policy.py screening.py
+      - name: Mypy checks for core pure modules
+        run: mypy --ignore-missing-imports config.py feature_policy.py
+      - name: Run offline tests
+        run: pytest -q
+      - name: Verify synthetic pipeline
+        run: python verify_pipeline.py --mode synthetic --scale 20 --output "${{ runner.temp }}/bannerghatta-synthetic-run"

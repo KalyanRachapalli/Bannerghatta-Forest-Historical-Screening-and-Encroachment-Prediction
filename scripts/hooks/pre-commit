@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+repo=$(git rev-parse --show-toplevel)
+cd "$repo"
+if [ -x .venv/Scripts/python.exe ]; then
+    exec .venv/Scripts/python.exe scripts/scan_slack_secrets.py
+fi
+if [ -x .venv/bin/python ]; then
+    exec .venv/bin/python scripts/scan_slack_secrets.py
+fi
+exec python3 scripts/scan_slack_secrets.py

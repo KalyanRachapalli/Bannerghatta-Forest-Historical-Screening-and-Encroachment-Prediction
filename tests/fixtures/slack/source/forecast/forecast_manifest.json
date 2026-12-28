@@ -1,0 +1,89 @@
+{
+  "schema": "bannerghatta-forecast-1",
+  "provenance": "REAL",
+  "inference": [
+    2026,
+    2029
+  ],
+  "stats": {
+    "execution": {
+      "forecast_model": "paired_snapshot_rf",
+      "fast": true,
+      "n_jobs": 2,
+      "retrospective": false,
+      "training_label_rule": {
+        "threshold": null
+      },
+      "probability_method": "constant_annual_hazard",
+      "temporal_validation": "unavailable"
+    },
+    "standing_forest_ha": 18949.57,
+    "high_risk_ha": 1892.39,
+    "high_priority_zones": 4679,
+    "average_tree_agreement": 0.9652863699245643
+  },
+  "annual_health": {
+    "2021": {
+      "reflectance": {
+        "red": {
+          "valid_fraction": 0.9999835251823052,
+          "min": 0.0010000000474974513,
+          "max": 0.66839998960495
+        },
+        "nir": {
+          "valid_fraction": 0.9999835251823052,
+          "min": 0.003800000064074993,
+          "max": 0.7304999828338623
+        },
+        "swir1": {
+          "valid_fraction": 0.9999835251823052,
+          "min": 0.007899999618530273,
+          "max": 0.7599999904632568
+        },
+        "swir2": {
+          "valid_fraction": 0.9999835251823052,
+          "min": 0.006899999920278788,
+          "max": 0.8205000162124634
+        },
+        "blue": {
+          "valid_fraction": 0.9999835251823052,
+          "min": 0.00139999995008111,
+          "max": 0.6155999898910522
+        }
+      },
+      "toa_pixels": 0,
+      "sr_pixels": 11896749
+    },
+    "2026": {
+      "reflectance": {
+        "red": {
+          "valid_fraction": 0.9999411613653757,
+          "min": 0.0,
+          "max": 0.7103999853134155
+        },
+        "nir": {
+          "valid_fraction": 0.9999411613653757,
+          "min": 0.0,
+          "max": 0.7427999973297119
+        },
+        "swir1": {
+          "valid_fraction": 0.9999411613653757,
+          "min": 0.007199999876320362,
+          "max": 0.9376000165939331
+        },
+        "swir2": {
+          "valid_fraction": 0.9999411613653757,
+          "min": 0.005150000099092722,
+          "max": 1.0068999528884888
+        },
+        "blue": {
+          "valid_fraction": 0.9999411613653757,
+          "min": 0.0,
+          "max": 0.6545500159263611
+        }
+      },
+      "toa_pixels": 0,
+      "sr_pixels": 11896245
+    }
+  }
+}

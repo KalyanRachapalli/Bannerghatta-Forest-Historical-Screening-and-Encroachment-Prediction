@@ -1,0 +1,48 @@
+{
+  "features": [
+    {
+      "properties": {
+        "tier": "High Risk",
+        "mean_probability": 0.31415,
+        "nearest_road_distance_m": 8.57,
+        "area_ha": 1.143,
+        "latitude": 12.812276423839668,
+        "longitude": 77.62485280570198,
+        "priority": 4
+      }
+    },
+    {
+      "properties": {
+        "tier": "High Risk",
+        "mean_probability": 0.31415,
+        "nearest_road_distance_m": 8.57,
+        "area_ha": 1.143,
+        "latitude": 12.8123681,
+        "longitude": 77.6156478,
+        "priority": 2
+      }
+    },
+    {
+      "properties": {
+        "tier": "High Risk",
+        "mean_probability": 0.31415,
+        "nearest_road_distance_m": 8.57,
+        "area_ha": 2.14,
+        "latitude": 12.8123681,
+        "longitude": 77.6156478,
+        "priority": 3
+      }
+    },
+    {
+      "properties": {
+        "tier": "High Risk",
+        "mean_probability": 0.31415,
+        "nearest_road_distance_m": 8.57,
+        "area_ha": 1.143,
+        "latitude": 12.8123681,
+        "longitude": 77.6156478,
+        "priority": 1
+      }
+    }
+  ]
+}

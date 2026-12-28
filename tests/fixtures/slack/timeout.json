@@ -1,0 +1,39 @@
+{
+  "purpose": "errors",
+  "message": {
+    "text": "Run timed out · 2026–2029. Forecast scenario estimate. Verify on the ground.",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Run timed out · 2026–2029"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Workflow  Forecast\nStage  Satellite tile export\nThe job exceeded its runtime limit. See the local worker log and timing report.\nLocal log reference unavailable in preview."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Independent holdout metrics are unavailable. Model validation is unavailable."
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "plain_text",
+            "text": "Forecast scenario estimate. Verify on the ground."
+          }
+        ]
+      }
+    ]
+  },
+  "attachments": []
+}

@@ -1,0 +1,49 @@
+{
+  "text": "Forecast completed · 2026–2029. Forecast scenario estimate. Verify on the ground.",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "Forecast completed · 2026–2029"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "plain_text",
+        "text": "Duration 12.5 s\nStanding forest  100.5 ha\nArea in the highest risk decile  10.2 ha\nHigh Risk zones  2"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "plain_text",
+        "text": "Independent holdout metrics are unavailable. Model validation is unavailable.\nAt least one reflectance band has low valid coverage.\nField verification and official boundary/land records are required before any action."
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "plain_text",
+          "text": "Forecast scenario estimate. Verify on the ground."
+        }
+      ]
+    },
+    {
+      "type": "actions",
+      "elements": [
+        {
+          "type": "button",
+          "text": {
+            "type": "plain_text",
+            "text": "Open in dashboard"
+          },
+          "url": "https://forest.example/dashboard/?workflow=forecast&start=2026&end=2029#forecast",
+          "action_id": "open_dashboard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Optional dependency. The forecasting and dashboard environments do not require it.
+slack-sdk>=3.33,<4
+tzdata>=2024.1
+psutil>=5.9,<8

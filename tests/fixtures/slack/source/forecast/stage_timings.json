@@ -1,0 +1,42 @@
+[
+  {
+    "stage": "data_acquisition",
+    "seconds": 2.00001522898674e-06,
+    "share_percent": 1.9396652035204593e-06
+  },
+  {
+    "stage": "validation",
+    "seconds": 8.169997800025158,
+    "share_percent": 7.92346988956481
+  },
+  {
+    "stage": "train_samples",
+    "seconds": 13.41169139998965,
+    "share_percent": 13.006996522768475
+  },
+  {
+    "stage": "forest_fit",
+    "seconds": 0.1063707999419421,
+    "share_percent": 0.10316108413961937
+  },
+  {
+    "stage": "forecast_inference",
+    "seconds": 10.455483700032346,
+    "share_percent": 10.139991748564102
+  },
+  {
+    "stage": "raster_writing",
+    "seconds": 2.626726799993776,
+    "share_percent": 2.547465888889165
+  },
+  {
+    "stage": "zone_writing",
+    "seconds": 65.67367010004818,
+    "share_percent": 63.691981358102964
+  },
+  {
+    "stage": "other",
+    "seconds": 2.6674203999573365,
+    "share_percent": 2.5869315683056606
+  }
+]

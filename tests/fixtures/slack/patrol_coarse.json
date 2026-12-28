@@ -1,0 +1,85 @@
+{
+  "purpose": "patrol",
+  "message": {
+    "text": "High Risk patrol digest · 2026–2029. Synthetic demonstration. Forecast scenario estimate. Verify on the ground.",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "High Risk patrol digest · 2026–2029"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "mrkdwn",
+          "text": "```\nPriority  Area (ha)       Score     Road band  1 km grid centre\n       1        4.4         31%   Under 100 m  12.809479, 77.611517  3 zones in this cell\n       4        1.1         31%   Under 100 m  12.809387, 77.620721\n```"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Each row shows a distinct grid cell. Areas are combined. Scores and road bands use the best-priority zone."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Coordinates and GPX/KML use 1 km grid centres. Scores are saved scenario estimates."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Independent holdout metrics are unavailable. Model validation is unavailable."
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Field verification and official boundary/land records are required before any action."
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "plain_text",
+            "text": "Synthetic demonstration. Forecast scenario estimate. Verify on the ground."
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "elements": [
+          {
+            "type": "button",
+            "text": {
+              "type": "plain_text",
+              "text": "Open map"
+            },
+            "url": "https://forest.example/dashboard/?workflow=forecast&start=2026&end=2029#patrol",
+            "action_id": "open_dashboard"
+          }
+        ]
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "filename": "patrol-1km.gpx",
+      "title": "Coarse patrol points (GPX)",
+      "content": "<?xml version='1.0' encoding='utf-8'?>\n<gpx version=\"1.1\" creator=\"Bannerghatta Forest Monitor\" xmlns=\"http://www.topografix.com/GPX/1/1\"><wpt lat=\"12.809479\" lon=\"77.611517\"><name>Patrol grid centre</name></wpt><wpt lat=\"12.809387\" lon=\"77.620721\"><name>Patrol grid centre</name></wpt></gpx>"
+    },
+    {
+      "filename": "patrol-1km.kml",
+      "title": "Coarse patrol points (KML)",
+      "content": "<?xml version='1.0' encoding='utf-8'?>\n<kml xmlns=\"http://www.opengis.net/kml/2.2\"><Document><Placemark><name>Patrol grid centre</name><Point><coordinates>77.611517,12.809479,0</coordinates></Point></Placemark><Placemark><name>Patrol grid centre</name><Point><coordinates>77.620721,12.809387,0</coordinates></Point></Placemark></Document></kml>"
+    }
+  ]
+}

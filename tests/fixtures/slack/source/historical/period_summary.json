@@ -1,0 +1,11 @@
+{
+  "start_year": 2021,
+  "end_year": 2026,
+  "season": "January-April",
+  "provenance": "REAL",
+  "conversion_ha": 1494.72,
+  "conversion_km2": 14.9472,
+  "paired_land_cover_ha": 119067.14,
+  "polygons": 6720,
+  "label": "Dynamic World modal trees to modal built"
+}

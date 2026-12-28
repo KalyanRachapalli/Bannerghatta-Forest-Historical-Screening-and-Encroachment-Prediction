@@ -1,0 +1,39 @@
+{
+  "purpose": "alerts",
+  "message": {
+    "text": "Forecast completed · 2026–2029. Forecast scenario estimate. Verify on the ground.",
+    "blocks": [
+      {
+        "type": "header",
+        "text": {
+          "type": "plain_text",
+          "text": "Forecast completed · 2026–2029"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Duration 103.1 s\nStanding forest  18,949.6 ha\nArea in the highest risk decile  1,892.4 ha\nHigh Risk zones  4,679"
+        }
+      },
+      {
+        "type": "section",
+        "text": {
+          "type": "plain_text",
+          "text": "Independent holdout metrics are unavailable. Model validation is unavailable.\nField verification and official boundary/land records are required before any action."
+        }
+      },
+      {
+        "type": "context",
+        "elements": [
+          {
+            "type": "plain_text",
+            "text": "Forecast scenario estimate. Verify on the ground."
+          }
+        ]
+      }
+    ]
+  },
+  "attachments": []
+}
